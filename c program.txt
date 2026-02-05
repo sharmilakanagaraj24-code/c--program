@@ -1,0 +1,472 @@
+1) GREATER AND SMALLER
+
+#include <stdio.h>
+  int main() {
+    int n;
+    scanf("%d",&n);
+    if(n>20){
+        printf("%d is greater than 20",n);
+    }
+    else{
+        printf("%d is smaller than 20",n);
+    }
+    return 0;
+}
+
+2) POSITIVE AND NEGATIVE NUMBER
+
+#include<stdio.h>
+int main(){
+    int n;
+    scanf("%d",&n);
+    if(n>0){
+        printf("it is a positive number");
+    }
+    else if(n<0){
+        printf("it is a negative number");
+    }
+    else{
+        printf("it is zero");
+    }
+    return 0;
+}
+
+3)EVEN NUMBER
+
+#include<stdio.h>
+int main(){
+    int n,i;
+    scanf("%d",&n);
+    for(i=0;i<=n;i++){
+        if(i%2==0){
+            printf("%d ",i);
+        }
+    }
+    return 0;
+}
+
+4)SUM OF THE DIGITS
+
+# include <stdio.h>
+int main()
+{ int num,sum = 0,digits;
+  printf("Enter a number :");
+  scanf("%d",&num);
+  while(num!=0){
+  digits=num%10;
+  sum=sum+digits;
+  num=num/10;
+  }
+  printf("%d",sum);
+  return 0;
+}
+
+5)
+
+#include<stdio.h>
+int main()
+{
+    int n,digit,count=0;
+    scanf("%d",&n);
+    printf("enter the number %d ",n);
+    while(n>0){
+        digit=n%10;
+        if(digit!=0 && n%digit==0){
+            count++;
+        }
+    }
+    printf("%d",count);
+    return 0;
+}
+
+6)LEAP YEAR OR NOT
+
+#include<stdio.h>
+int main()
+{
+    int year;
+    scanf("%d",&year);
+    printf("enter the year:%d",year);
+    if((year%4==0)&&(year%400==0)&&(year%100!=0)){
+        printf("it is a leap year");
+    }
+    else{
+        printf("it is not a leap year");
+    }
+    return 0;
+}
+
+7)PALINDROME
+
+#include<stdio.h>
+int main()
+{
+    int n,rev=0,digit,temp;
+    scanf("%d",&n);
+    temp=n;
+    while(n>0){
+        digit =n%10;
+        rev=rev*10+digit;
+        n=n/10;
+    }
+    if(rev==temp){
+        printf("it is a palindrome");
+    }
+    else{
+        printf("it is not a palindrome");
+    }
+    return 0;
+}
+
+8)SUM OF DIGITS
+
+#include<stdio.h>
+int addDigits(int num){
+    int d;
+    while(num>=10){
+        int sum=0;
+        while(num>0){
+            sum+=num%10;
+            num/=10;
+            }
+        d=sum;
+    }
+    printf("%d",d);
+}
+int main(){
+    addDigits(38);
+}
+
+9)FACTORIAL OR NUMBER OF WAYS
+
+#include<stdio.h>
+int main(){
+    int n,i;
+    int fact=1;
+    scanf("%d",&n);
+    printf("Enter the number of steps:%d\n",n);
+    for(i=n;i>0;i--){
+        fact*=i;
+    }
+    printf("number of posible way venkatesh have %d",fact);
+}
+
+10)PRIME OR NOT A PRIME
+
+#include<stdio.h>
+int main()
+{
+    int n,i,count=0;
+    scanf("%d",&n);
+    printf("enter the number:%d",&n);
+    for(i=1;i<=n;i++){
+        if(n%i==0){
+            count++;
+        }
+    }
+    if(count==2){
+        printf("it is a prime number");
+    }
+    else{
+        printf("it is not a prime number");
+    }
+    return 0;
+}
+
+11)SWITCH CASE
+
+#include<stdio.h>
+int main(){
+    int n;
+    scanf("%d",&n);
+    printf("enter the number:%d",n);
+    switch(n){
+        case 1:
+        printf("sunday");
+        break;
+        case 2:
+        printf("monday");
+        break;
+        case 3:
+        printf("tueday");
+        break;
+        case 4:
+        printf("wednesday");
+        break;
+        case 5:
+        printf("thursday");
+        break;
+        case 6:
+        printf("friday");
+        break;
+        case 7:
+        printf("saturday");
+        break;
+        default:
+        printf("invalid input");
+    }
+    return 0;
+}
+
+12)REVERSE THE NUMBER
+
+#include<stdio.h>
+int main(){
+    int n,rev=0,digit;
+    scanf("%d",&n);
+    while(n>0){
+        digit=n%10;
+        rev=rev*10+digit;
+        n=n/10;
+    }
+    printf("%d",rev);
+    return 0;
+}
+
+13)ARMSTRONG NUMBER
+
+#include<stdio.h>
+int main(){
+    int n,sum=0,digit,temp;
+    scanf("%d",&n);
+    temp=n;
+    while(n>0){
+        digit=n%10;
+        sum=sum+(digit*digit*digit);
+        n=n/10;
+        }
+        if(sum == temp){
+        printf("it is an armstrong number");
+        }
+        else{
+        printf("it is not an armstrong number");
+        }
+        return 0;
+}
+
+14)TRIBONNACI
+
+#include <stdio.h>
+int main() {
+    int n, a = 0, b = 1, c=1,d, i;
+     scanf("%d", &n);
+      for (i = 3; i <= n; i++) {
+        d= a + b+c;
+        printf(" %d",d);
+        a = b;
+        b = c;
+        c = d;
+    }
+
+    return 0;
+}
+
+15)FIBONNACI
+
+#include <stdio.h>
+int main() {
+    int n, a = 0, b = 1, c, i;
+    scanf("%d", &n);
+    printf("%d %d ",a,b);
+      for (i = 3; i <= n; i++) {
+        c= a + b;
+        printf(" %d",c);
+        a = b;
+        b = c;
+        
+    }
+
+    return 0;
+}
+
+16)NUMBER OF CUTS
+
+#include <stdio.h>
+
+int main() {
+    int n;
+
+    printf("Enter number of slices: ");
+    scanf("%d", &n);
+
+    if (n == 1) {
+        printf("Minimum cuts = 0\n");
+    }
+    else if (n % 2 == 0) {
+        printf("Minimum cuts = %d\n", n / 2);
+    }
+    else {
+        printf("Minimum cuts = %d\n", n);
+    }
+
+    return 0;
+}
+
+17)RANDOM NUMBER
+
+#include<stdio.h>
+ #include<stdlib.h>
+ #include<time.h>
+ int main() {
+    int number, guess;
+
+    srand(time(0));             
+    number = rand() % 100 + 1;    
+
+    printf("Guess a number between 1 and 100: \n");
+    guess=0;
+    while(guess!=number){
+    printf("Enter your guess:\n");
+    scanf("%d", &guess);
+    if(guess>number){
+        printf("Too high!try again\n");
+    }
+    else if(guess<number){
+        printf("Too low !try again\n");
+    }
+    else{
+        printf("Correct!you guessed the number\n");
+    }
+}
+}
+
+18) COUNT OF COMMON FACTORS
+
+#include<stdio.h>
+int main()
+{
+    int a,b,i,count=0;
+    scanf("%d %d",&a,&b);
+    for(i=1;i <= a && i <= b;i++){
+        if(a % i == 0 && b % i == 0){
+            count++;
+        }
+    }
+    printf("count of common factors:%d",count);
+    return 0;
+}
+
+20)DECENDING OF STARS
+
+#include <stdio.h>
+int main() {
+ int n,i,j;
+    scanf("%d",&n);
+    for(i=1;i<=n;i++){
+        for(j=i;j<=n;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+    return 0;
+}
+
+21)STAIRCASE OF STARS
+
+#include <stdio.h>
+int main() {
+    int n,i,j;
+    scanf("%d",&n);
+    for(i=1;i<=n;i++){
+        for(j=1;j<=i;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+}
+ 
+22)RECTANGLE PATTERN 
+
+#include <stdio.h>
+int main() {
+        int a,b,i,j;
+    scanf("%d %d",&a,&b);
+    for(i=1;i<=a;i++){
+        for(j=1;j<=b;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+    return 0;
+}
+
+23)ARITHMETIC OPERATION
+
+#include <stdio.h>
+int main() {
+ int a,b;
+    scanf("%d",&a);
+    scanf("%d",&b);
+    printf("Sum: %d\n",a+b);
+    printf("Difference: %d\n",a-b);
+    printf("Product: %d\n",a*b);
+    printf("Quotient: %d\n",a/b);
+    printf("Remainder: %d\n",a%b);
+    return 0;
+}
+ 24)TRIANGLE TYPE DETECTOR
+
+#include <stdio.h>
+int main() {
+  int a,b,c;
+    scanf("%d %d %d",&a,&b,&c);
+    if(a + b > c && b + c > a && c + a > b){
+        if(a == b && b == c && c == a){
+            printf("Equilateral Triangle");
+        }
+        else if((a == b) != c && (a == c) != b && (b == c) != a){
+            printf("Isosceles Triangle");
+        }
+        else{
+            printf("Scalene Triangle");
+        }
+    }
+    else{
+        printf("Not a valid triangle");
+    }
+    return 0;
+}
+ 25) BINARY PATTERN
+
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    for (int i = 0; i < n; i++) {
+        int bit = (i % 2 == 0) ? 1 : 0;
+
+        for (int j = 0; j < n - i; j++) {
+            printf("%d", bit);
+            bit = 1 - bit;
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+ 
